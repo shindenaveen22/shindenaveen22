@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
+  <title id="title">Naveen Sindhe profile footer</title>
+  <desc id="desc">Animated midnight navy footer invitation to connect with Naveen Sindhe.</desc>
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="0.5" stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1E3A8A"/>
+      <stop offset="0.5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="180" rx="12" fill="url(#footerBg)"/>
+  <path d="M0 150C210 105 365 180 575 145C795 108 970 135 1200 74V180H0Z" fill="#3B82F6" opacity="0.14">
+    <animate attributeName="d" dur="9s" repeatCount="indefinite"
+      values="M0 150C210 105 365 180 575 145C795 108 970 135 1200 74V180H0Z;M0 125C220 170 410 105 590 140C785 178 1010 100 1200 112V180H0Z;M0 150C210 105 365 180 575 145C795 108 970 135 1200 74V180H0Z"/>
+  </path>
+  <rect x="330" y="58" width="540" height="2" rx="1" fill="url(#line)">
+    <animate attributeName="x" values="330;300;330" dur="5s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="540;600;540" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="600" y="105" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="2">
+    LET'S BUILD SOMETHING MEANINGFUL
+  </text>
+  <text x="600" y="137" text-anchor="middle" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="4">
+    OPEN TO OPPORTUNITIES
+  </text>
+  <circle cx="1080" cy="58" r="5" fill="#38BDF8" opacity="0.8">
+    <animate attributeName="cy" values="58;48;58" dur="3s" repeatCount="indefinite"/>
+  </circle>
+</svg>
