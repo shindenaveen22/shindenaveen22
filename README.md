@@ -54,6 +54,24 @@ A machine learning application designed to classify news content using natural l
 
 **Tech:** Python, Flask, Scikit-learn, NLP, TF-IDF
 
+### React Practice Studio
+
+A responsive React learning application demonstrating reusable UI components, routing, data binding, form handling, validation, and product API workflows.
+
+**Tech Stack:** React.js, Vite, JavaScript, React Router, Bootstrap, Formik, Yup, Axios.
+
+**Key Features:**
+
+- React Router navigation and multiple example pages.
+- Data binding and product search/filtering.
+- Controlled and uncontrolled form examples.
+- Formik forms with Yup validation.
+- Product API integration examples.
+- Lazy loading using React.lazy and Suspense.
+- Responsive user interface.
+
+[![View Repository](https://img.shields.io/badge/View_Repository-1E3A8A?style=for-the-badge&logo=github&logoColor=F8FAFC)](https://github.com/shindenaveen22/React-Practice-Project-)
+
 ### Personal Portfolio
 
 My personal portfolio showcasing projects, skills, and professional profile.
