@@ -44,7 +44,7 @@ I am currently seeking opportunities where I can contribute as a software or fro
 
 A secure voting application combining face authentication with blockchain-inspired integrity controls.
 
-**Tech:** Python, Flask, HTML, CSS, JavaScript, OpenCV, Blockchain, SQLite, SHA-256
+**Tech:** Python, Flask, HTML, CSS, JavaScript, OpenCV, Blockchain, SHA-256
 
 [![View Repository](https://img.shields.io/badge/View_Repository-1E3A8A?style=for-the-badge&logo=github&logoColor=F8FAFC)](https://github.com/shindenaveen22/face-recognition-voting-system)
 
